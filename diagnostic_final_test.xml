@@ -1,0 +1,4165 @@
+<?xml version="1.0"?>
+<questestinterop xmlns="http://www.imsglobal.org/xsd/ims_qtiasiv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/ims_qtiasiv1p2 http://www.imsglobal.org/xsd/ims_qtiasiv1p2p1.xsd">
+  <objectbank ident="g35f0278aedc05c6245b6a12bfa5eb385" canvas_item_bank="true">
+    <qtimetadata>
+      <qtimetadatafield>
+        <fieldlabel>bank_title</fieldlabel>
+        <fieldentry>COMPREHENSIVE ASSESSMENT</fieldentry>
+      </qtimetadatafield>
+      <qtimetadatafield>
+        <fieldlabel>bank_type</fieldlabel>
+        <fieldentry>Course</fieldentry>
+      </qtimetadatafield>
+    </qtimetadata>
+    <item ident="fc5373553ceb70901028fb81e776512e" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>ad424b1e-e198-40ba-a584-72599360a670,bfd5d500-d698-4033-ad19-83f46bf3b4a3,d09d9304-9e2f-4d61-850a-2b975a17e1d9,058ce39b-a255-41b6-8165-4b1c7f688639</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>2babe55e554d164ec40b440e3fdfd2df</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;&lt;em&gt;&lt;u&gt;Between&lt;/u&gt; the park and the road there's a cycle lane.&lt;/em&gt;&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="ad424b1e-e198-40ba-a584-72599360a670">
+              <material>
+                <mattext texttype="text/html">adverb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bfd5d500-d698-4033-ad19-83f46bf3b4a3">
+              <material>
+                <mattext texttype="text/html">noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d09d9304-9e2f-4d61-850a-2b975a17e1d9">
+              <material>
+                <mattext texttype="text/html">preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="058ce39b-a255-41b6-8165-4b1c7f688639">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">d09d9304-9e2f-4d61-850a-2b975a17e1d9</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Look at the words that follow - if it is a noun phrase, it's probably introduced by a preposition.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="0d80da09525a94496ed7c3640f7b8507" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>b0d9e6d0-8539-43b2-aae1-d31e108fac88,64c1fb83-51e6-45b6-8fce-9709dc6ec64f,364130b8-dc9f-4e53-92bb-b32dad502bf9,7ab964e5-da6b-49e5-89fc-24424659d29e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>44b8d7f04bce9f7e67a199637ad37917</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;When we &lt;u&gt;get&lt;/u&gt; to Seattle, let's go to Pioneer Square.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="b0d9e6d0-8539-43b2-aae1-d31e108fac88">
+              <material>
+                <mattext texttype="text/html">verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="64c1fb83-51e6-45b6-8fce-9709dc6ec64f">
+              <material>
+                <mattext texttype="text/html">noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="364130b8-dc9f-4e53-92bb-b32dad502bf9">
+              <material>
+                <mattext texttype="text/html">preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7ab964e5-da6b-49e5-89fc-24424659d29e">
+              <material>
+                <mattext texttype="text/html">determiner</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">b0d9e6d0-8539-43b2-aae1-d31e108fac88</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This tells you what the subject "we" is doing.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="07ba0a5273643853d1815fd8330f7de7" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>137ad67c-365b-4d68-b969-8e96126e4742,170e5a4b-b9ef-40ab-9adf-00940b3a7399,f8c10167-0f7e-4220-98f0-6239d5a20fd6,5dd37fdc-1ab8-4faa-9a8a-49c7a6d90619</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>3325bd519f0a4047df8bd51232309f52</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;Did &lt;u&gt;he&lt;/u&gt; tell you that he loved you?&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="137ad67c-365b-4d68-b969-8e96126e4742">
+              <material>
+                <mattext texttype="text/html">preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="170e5a4b-b9ef-40ab-9adf-00940b3a7399">
+              <material>
+                <mattext texttype="text/html">verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f8c10167-0f7e-4220-98f0-6239d5a20fd6">
+              <material>
+                <mattext texttype="text/html">pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5dd37fdc-1ab8-4faa-9a8a-49c7a6d90619">
+              <material>
+                <mattext texttype="text/html">determiner</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">f8c10167-0f7e-4220-98f0-6239d5a20fd6</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"He" stands for a noun of some kind, like "Roger" or "the man in the red shirt", so it is a pronoun.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="33e93748e82277ac208401dbb07a9e48" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>8ed1217f-cd81-425a-a43f-0d52ad9f9e80,dfa6a501-23c7-4a7b-a87b-2cc1dea36db9,a8f28c73-d087-4fa5-98de-35ca235089cf,0d870d57-13ec-49b9-84a4-51e5b2b42bf0</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>ba595b4b9239d56baae77245690db3c7</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;He had an &lt;u&gt;unusually&lt;/u&gt; large nose.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="8ed1217f-cd81-425a-a43f-0d52ad9f9e80">
+              <material>
+                <mattext texttype="text/html">adverb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dfa6a501-23c7-4a7b-a87b-2cc1dea36db9">
+              <material>
+                <mattext texttype="text/html">pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a8f28c73-d087-4fa5-98de-35ca235089cf">
+              <material>
+                <mattext texttype="text/html">conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="0d870d57-13ec-49b9-84a4-51e5b2b42bf0">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">8ed1217f-cd81-425a-a43f-0d52ad9f9e80</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"Unusually" modifies (tells us more information about) the adjective "large", so it's an adverb.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="76f451a24a980fc9f98e8541debddfcb" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>62bbd652-0edd-45ab-b01a-45dcca20145a,1fe2ce84-aa27-490b-a0d1-f000dd4c4d96,89484ad6-d0bd-4554-aa28-32e6c0459156,5461905e-c0e2-45c5-b61a-b3a017e6004e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>175c1cb3574b3865485e021bb657f96e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;I'm &lt;u&gt;happier&lt;/u&gt; than I've ever been before.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="62bbd652-0edd-45ab-b01a-45dcca20145a">
+              <material>
+                <mattext texttype="text/html">adverb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="1fe2ce84-aa27-490b-a0d1-f000dd4c4d96">
+              <material>
+                <mattext texttype="text/html">preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="89484ad6-d0bd-4554-aa28-32e6c0459156">
+              <material>
+                <mattext texttype="text/html">verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5461905e-c0e2-45c5-b61a-b3a017e6004e">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">5461905e-c0e2-45c5-b61a-b3a017e6004e</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"Happier" tells us information about the pronoun "I", and words which modify nouns or pronouns are adjectives.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="b823dfced8eecfc0c2a629997646a175" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>f7083916-3b17-4ee4-a867-5dc7a13d178a,6a72bb7f-3307-46c8-91cf-36da62cf80cd,7d2c1661-32a2-43aa-bf59-66a6b25dfd92,30c1ad99-4532-46a5-a707-93d4184fdd98</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>1db84980f11c019022c71f498568e7eb</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;If there is &lt;u&gt;time&lt;/u&gt;, I'd like to visit the Lincoln Memorial.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="f7083916-3b17-4ee4-a867-5dc7a13d178a">
+              <material>
+                <mattext texttype="text/html">noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="6a72bb7f-3307-46c8-91cf-36da62cf80cd">
+              <material>
+                <mattext texttype="text/html">verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7d2c1661-32a2-43aa-bf59-66a6b25dfd92">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="30c1ad99-4532-46a5-a707-93d4184fdd98">
+              <material>
+                <mattext texttype="text/html">adverb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">f7083916-3b17-4ee4-a867-5dc7a13d178a</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"Time" doesn't modify any other word in the sentence: it is a concept (a "thing"), so it is a noun.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="0b5864cf54ff42651126b6815e3eac49" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>4ec213f8-0ba9-452e-9177-3c68c106a232,fbffdf75-cc90-4b80-ba63-d7abec6728f7,19dbd9b0-1eba-4ff1-ba0e-efc39d02bbab,b337a646-4104-4cf1-9dc9-c76667b4314c</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>f34352d92875ea613081c4ac8d24f2f8</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;There were &lt;u&gt;several&lt;/u&gt; children on the bus.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="4ec213f8-0ba9-452e-9177-3c68c106a232">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="fbffdf75-cc90-4b80-ba63-d7abec6728f7">
+              <material>
+                <mattext texttype="text/html">determiner</mattext>
+              </material>
+            </response_label>
+            <response_label ident="19dbd9b0-1eba-4ff1-ba0e-efc39d02bbab">
+              <material>
+                <mattext texttype="text/html">conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b337a646-4104-4cf1-9dc9-c76667b4314c">
+              <material>
+                <mattext texttype="text/html">noun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">fbffdf75-cc90-4b80-ba63-d7abec6728f7</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Excellent</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"Several" gives us information about the noun "children", so it is a quantifier - a kind of determiner.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="c20c80835b241c9da0861b8a63c33c5c" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>17a52058-3bb3-4e83-94c0-232bed0a18af,b077327f-6dfa-45b0-bd86-7a88d754bec8,bc35bd24-250e-4468-954a-90f67dd22767</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>05bca913fff4107495939c1bc12b3884</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;&lt;u&gt;A long, embarrassed silence&lt;/u&gt; followed his outburst.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="17a52058-3bb3-4e83-94c0-232bed0a18af">
+              <material>
+                <mattext texttype="text/html">phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b077327f-6dfa-45b0-bd86-7a88d754bec8">
+              <material>
+                <mattext texttype="text/html">main/independent clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bc35bd24-250e-4468-954a-90f67dd22767">
+              <material>
+                <mattext texttype="text/html">subordinate/dependent clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">17a52058-3bb3-4e83-94c0-232bed0a18af</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This has no verb, so cannot be any kind of clause.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="396fd8877bbf4182fb0e100591a502ba" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>7f7571f1-02dd-45b9-a0ff-6211fcdfbf3d,bc8c2cc1-ee9f-432b-bfbd-2842012a14fb,7674d67f-c58e-4ae3-b74b-ce893062fcd7</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>6637e08e9397871427b92dac3efed62e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;In the end, &lt;u&gt;I found the keys&lt;/u&gt; behind the sofa.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="7f7571f1-02dd-45b9-a0ff-6211fcdfbf3d">
+              <material>
+                <mattext texttype="text/html">phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bc8c2cc1-ee9f-432b-bfbd-2842012a14fb">
+              <material>
+                <mattext texttype="text/html">main/independent clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7674d67f-c58e-4ae3-b74b-ce893062fcd7">
+              <material>
+                <mattext texttype="text/html">subordinate/dependent clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">bc8c2cc1-ee9f-432b-bfbd-2842012a14fb</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This has a subject and verb, so is a clause; it can stand on its own, so it is a main clause.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="3ea535992d87128a8ec29f36959d423e" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>ffae01f8-be0f-4aa7-ab62-57dec113a9ab,12998a8e-a5c5-41b2-b208-3d140637e0d9,9b6ead17-e353-49ff-b78f-0703c8c7b16e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>39b85e1ecf5fbf2876ff60195dca6db8</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;They stole the food &lt;u&gt;because they were hungry&lt;/u&gt;.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="ffae01f8-be0f-4aa7-ab62-57dec113a9ab">
+              <material>
+                <mattext texttype="text/html">phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="12998a8e-a5c5-41b2-b208-3d140637e0d9">
+              <material>
+                <mattext texttype="text/html">main/independent clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9b6ead17-e353-49ff-b78f-0703c8c7b16e">
+              <material>
+                <mattext texttype="text/html">subordinate/dependent clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">9b6ead17-e353-49ff-b78f-0703c8c7b16e</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's correct</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This tells you WHY they stole the food. It cannot stand on its own, because it doesn't tell you WHAT happened.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="e39b77e73c3f049e5f05deb88a3f8727" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>d8116ff4-4995-4218-a1f5-524857d4745c,66451aab-820a-4b6b-987a-473e072bb96c,beb2c0e8-0be8-4bdc-a864-45343af9dd5a,12ccd727-e5bc-4d60-9183-060e45454dc0</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>1695d649ce63b81c1a21f2b362f6fac9</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Fill in the blank with the best option:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;My sister looks like me but neither ______________ looks like our parents!&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="d8116ff4-4995-4218-a1f5-524857d4745c">
+              <material>
+                <mattext texttype="text/html">she nor I</mattext>
+              </material>
+            </response_label>
+            <response_label ident="66451aab-820a-4b6b-987a-473e072bb96c">
+              <material>
+                <mattext texttype="text/html">she nor me</mattext>
+              </material>
+            </response_label>
+            <response_label ident="beb2c0e8-0be8-4bdc-a864-45343af9dd5a">
+              <material>
+                <mattext texttype="text/html">her nor I</mattext>
+              </material>
+            </response_label>
+            <response_label ident="12ccd727-e5bc-4d60-9183-060e45454dc0">
+              <material>
+                <mattext texttype="text/html">her nor me</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">d8116ff4-4995-4218-a1f5-524857d4745c</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Excellent!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This is tricky - try one at a time, and then put them together.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="92a2683b158f44a697385471945ef428" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>d87b7279-5f9e-474f-a7d9-3ea8b9e022dd,20f3dd0a-0841-4cd7-93ab-78260f64e53d,49173c25-d2a2-4a2e-a298-1ae8e1c2edcb,152f7842-4566-4857-9536-4ffd131d7299</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>6b43d0090a08c5f008db4c94071e1336</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence below:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;The book &lt;u&gt;that you lent me&lt;/u&gt; is about decorating.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="d87b7279-5f9e-474f-a7d9-3ea8b9e022dd">
+              <material>
+                <mattext texttype="text/html">adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="20f3dd0a-0841-4cd7-93ab-78260f64e53d">
+              <material>
+                <mattext texttype="text/html">adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="49173c25-d2a2-4a2e-a298-1ae8e1c2edcb">
+              <material>
+                <mattext texttype="text/html">noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="152f7842-4566-4857-9536-4ffd131d7299">
+              <material>
+                <mattext texttype="text/html">noun clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">20f3dd0a-0841-4cd7-93ab-78260f64e53d</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">The clause modifies the noun "everything"; also, it has a "hole" - after "know" - that is filled by the relocated pronoun "that".</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="3473520e162f0456f60191450cc184fb" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>802056e7-d9ee-4f63-8d42-9c22d73c2d0d,c6b45e7c-aac9-4d2f-a69e-a9ca75c4be21,3200443f-6a42-4257-a4db-bb3358f6ded7,51db7021-b730-4efd-876c-0dab9c4814a4</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>eaf175b86ef564b9bbe39604ff54bd58</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence below:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;It's not &lt;u&gt;that I don't love you.&lt;/u&gt;&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="802056e7-d9ee-4f63-8d42-9c22d73c2d0d">
+              <material>
+                <mattext texttype="text/html">adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="c6b45e7c-aac9-4d2f-a69e-a9ca75c4be21">
+              <material>
+                <mattext texttype="text/html">adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3200443f-6a42-4257-a4db-bb3358f6ded7">
+              <material>
+                <mattext texttype="text/html">noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="51db7021-b730-4efd-876c-0dab9c4814a4">
+              <material>
+                <mattext texttype="text/html">noun clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">51db7021-b730-4efd-876c-0dab9c4814a4</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This is definitely a clause - it has a subject and a verb; but it cannot be an adjective clause because there is no noun for it to modify. Instead, it is a complement, like "It is not &lt;u&gt;a problem.&lt;/u&gt;" So it is a noun clause.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="ac14036bb00e080d3e8a1080ac81c238" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>41b7fd09-a52a-46e0-a12e-6317007a89b0,6d8b81de-fd5e-450d-b402-5b1fc66c1531,d51b7441-d023-4000-9e8d-bf2402c863c0,2d647414-f6d4-4741-ae62-429c6f4f6a3d</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>6bc449e64304c2c1dba0dcfbcd098fed</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence below:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;The food was OK, but the service was &lt;u&gt;truly awful&lt;/u&gt;.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="41b7fd09-a52a-46e0-a12e-6317007a89b0">
+              <material>
+                <mattext texttype="text/html">adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="6d8b81de-fd5e-450d-b402-5b1fc66c1531">
+              <material>
+                <mattext texttype="text/html">adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d51b7441-d023-4000-9e8d-bf2402c863c0">
+              <material>
+                <mattext texttype="text/html">noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="2d647414-f6d4-4741-ae62-429c6f4f6a3d">
+              <material>
+                <mattext texttype="text/html">noun clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">41b7fd09-a52a-46e0-a12e-6317007a89b0</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Excellent!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This is an example of an adjective phrase that can be attributive (e.g. "truly awful service")or predicative (e.g. "The service was truly awful.") Don't be misled by the adverb - all that does is intensify the adjective, so it is part of the phrase, too.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="3c51c9b08d05a41de73070e7ebba6172" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>879198e1-6678-4e76-a667-8a50a3d49e70,190a4175-7901-4725-b9e7-7796d71fd50d,6d187992-477c-4ad6-9115-1563b956bf7d,d3252956-738c-42bc-802a-cfae3a34f086</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>fd6dbdb4f86247e301f3019a7ca094d9</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of speech:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;The movie is long &lt;u&gt;and&lt;/u&gt; rambling.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="879198e1-6678-4e76-a667-8a50a3d49e70">
+              <material>
+                <mattext texttype="text/html">adverb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="190a4175-7901-4725-b9e7-7796d71fd50d">
+              <material>
+                <mattext texttype="text/html">adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="6d187992-477c-4ad6-9115-1563b956bf7d">
+              <material>
+                <mattext texttype="text/html">verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d3252956-738c-42bc-802a-cfae3a34f086">
+              <material>
+                <mattext texttype="text/html">conjunction</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">d3252956-738c-42bc-802a-cfae3a34f086</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">"And" joins two ideas - "long" and "rambling", so it is a conjunction.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="de3d9c78ac7d31601ec3776def6880da" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>true_false_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>true_choice,false_choice</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>448a9af61dac599971cee671a83e85c7</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;The underlined part of this sentence is a non-defining (non-restrictive) adjective clause:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;Human beings&lt;u&gt;, who need water to survive,&lt;/u&gt; may soon find that clean drinking water is more precious than gold.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="true_choice">
+              <material>
+                <mattext texttype="text/html">True</mattext>
+              </material>
+            </response_label>
+            <response_label ident="false_choice">
+              <material>
+                <mattext texttype="text/html">False</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">true_choice</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">If the clause has commas, it is non-defining.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="2478352ab8e5e8c91e645de5df274f63" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>matching_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>0eed70e9-2f9f-4d21-91f1-979de093e309,11235905-3cb3-48c9-a26b-1cf4c22902c7,3256d847-645a-4c30-bbfb-65996e85064d,4a7908d1-cb4c-4132-8a46-eac6c778670c,b48c8339-41ab-4384-8af5-df3fe836bc2b,cad35318-fd61-438b-b0ea-1a891cebf12c,d9820c9d-ddad-47c5-ae53-27afc8ed3cbb,f6dc71c7-29df-462c-a984-989755fbf521</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>c4e39a9515fc4416570c3a65872ddcdb</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>scoring_algorithm</fieldlabel>
+            <fieldentry>PartialDeep</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the kind of pronoun (or determiner) *in asterisks* in each sentence below:&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response_4a7908d1-cb4c-4132-8a46-eac6c778670c">
+          <material>
+            <mattext texttype="text/plain">I still have my textbook, but Natalie sold *hers*.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+          <material>
+            <mattext texttype="text/plain">There is *a* dog on the front porch.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_3256d847-645a-4c30-bbfb-65996e85064d">
+          <material>
+            <mattext texttype="text/plain">*Some of* our friends were involved in the accident.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_0eed70e9-2f9f-4d21-91f1-979de093e309">
+          <material>
+            <mattext texttype="text/plain">*He* never talks about the war.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_b48c8339-41ab-4384-8af5-df3fe836bc2b">
+          <material>
+            <mattext texttype="text/plain">Don't step on *my* blue suede shoes.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_11235905-3cb3-48c9-a26b-1cf4c22902c7">
+          <material>
+            <mattext texttype="text/plain">If I tell *you* a secret, do you promise to keep it?</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_cad35318-fd61-438b-b0ea-1a891cebf12c">
+          <material>
+            <mattext texttype="text/plain">Brian took *the* train home.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_f6dc71c7-29df-462c-a984-989755fbf521">
+          <material>
+            <mattext texttype="text/plain">I cut *myself* shaving.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="0eed70e9-2f9f-4d21-91f1-979de093e309">
+              <material>
+                <mattext>subject pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="11235905-3cb3-48c9-a26b-1cf4c22902c7">
+              <material>
+                <mattext>object pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3256d847-645a-4c30-bbfb-65996e85064d">
+              <material>
+                <mattext>quantifier</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4a7908d1-cb4c-4132-8a46-eac6c778670c">
+              <material>
+                <mattext>possessive pronoun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b48c8339-41ab-4384-8af5-df3fe836bc2b">
+              <material>
+                <mattext>possessive determiner/adjective</mattext>
+              </material>
+            </response_label>
+            <response_label ident="cad35318-fd61-438b-b0ea-1a891cebf12c">
+              <material>
+                <mattext>definite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">
+              <material>
+                <mattext>indefinite article</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6dc71c7-29df-462c-a984-989755fbf521">
+              <material>
+                <mattext>reflexive pronoun</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_4a7908d1-cb4c-4132-8a46-eac6c778670c">4a7908d1-cb4c-4132-8a46-eac6c778670c</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_d9820c9d-ddad-47c5-ae53-27afc8ed3cbb">d9820c9d-ddad-47c5-ae53-27afc8ed3cbb</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_3256d847-645a-4c30-bbfb-65996e85064d">3256d847-645a-4c30-bbfb-65996e85064d</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_0eed70e9-2f9f-4d21-91f1-979de093e309">0eed70e9-2f9f-4d21-91f1-979de093e309</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_b48c8339-41ab-4384-8af5-df3fe836bc2b">b48c8339-41ab-4384-8af5-df3fe836bc2b</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_11235905-3cb3-48c9-a26b-1cf4c22902c7">11235905-3cb3-48c9-a26b-1cf4c22902c7</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_cad35318-fd61-438b-b0ea-1a891cebf12c">cad35318-fd61-438b-b0ea-1a891cebf12c</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_f6dc71c7-29df-462c-a984-989755fbf521">f6dc71c7-29df-462c-a984-989755fbf521</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Try again...</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="40c48590953293d9686e23153bb70962" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>d9039714-c833-404d-b9c3-c1df11de313f,99742053-85ea-4a79-bc05-f4592222342b,f6ff6952-1118-407b-8eab-2875b708ec52,31288aef-e721-4a93-9ec4-c08ef1c59d3c</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>7642acb2c20bd53629e473aff3eddafc</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;While we &lt;u&gt;were playing&lt;/u&gt; tennis, it started to rain.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="d9039714-c833-404d-b9c3-c1df11de313f">
+              <material>
+                <mattext texttype="text/html">past perfect</mattext>
+              </material>
+            </response_label>
+            <response_label ident="99742053-85ea-4a79-bc05-f4592222342b">
+              <material>
+                <mattext texttype="text/html">past progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f6ff6952-1118-407b-8eab-2875b708ec52">
+              <material>
+                <mattext texttype="text/html">past simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="31288aef-e721-4a93-9ec4-c08ef1c59d3c">
+              <material>
+                <mattext texttype="text/html">past modal</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">99742053-85ea-4a79-bc05-f4592222342b</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="ae9ce055b3e06bf085f8ce002ef40515" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>291744de-aa4f-4e34-96da-f81df103ad85,2043c946-f824-4e27-993b-d0cce0071e9d,5726cb69-8296-4513-9efc-10237bbe8478,edfa9f2a-6ebc-4ad1-be1d-cfa9a65d740d</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>80b3e259caf60e51717330c226f812bf</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;She &lt;u&gt;will be coming&lt;/u&gt; round the mountain when she comes.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="291744de-aa4f-4e34-96da-f81df103ad85">
+              <material>
+                <mattext texttype="text/html">past perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="2043c946-f824-4e27-993b-d0cce0071e9d">
+              <material>
+                <mattext texttype="text/html">present perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5726cb69-8296-4513-9efc-10237bbe8478">
+              <material>
+                <mattext texttype="text/html">future perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="edfa9f2a-6ebc-4ad1-be1d-cfa9a65d740d">
+              <material>
+                <mattext texttype="text/html">future progressive (continuous)</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">edfa9f2a-6ebc-4ad1-be1d-cfa9a65d740d</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="225811ad1f07246b4b1073095eb89457" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>8ba0db23-01e0-44e7-b95f-fd367cb0cc36,34ece4a4-d13c-4a9e-9dc8-6b442dc53340,68232f76-a7d9-46cc-8611-10c30c99e10f,ae60ad5e-3fcb-43af-92f8-1dc819fc81ad</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>79ee57b08b18e870166d020b8c633b6e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;What &lt;u&gt;are you doing&lt;/u&gt;?&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="8ba0db23-01e0-44e7-b95f-fd367cb0cc36">
+              <material>
+                <mattext texttype="text/html">present progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="34ece4a4-d13c-4a9e-9dc8-6b442dc53340">
+              <material>
+                <mattext texttype="text/html">present perfect</mattext>
+              </material>
+            </response_label>
+            <response_label ident="68232f76-a7d9-46cc-8611-10c30c99e10f">
+              <material>
+                <mattext texttype="text/html">present simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ae60ad5e-3fcb-43af-92f8-1dc819fc81ad">
+              <material>
+                <mattext texttype="text/html">present perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">8ba0db23-01e0-44e7-b95f-fd367cb0cc36</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="c2bef5a0cbf1a447081833609bb36d93" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>b7ba9ecc-b067-4a5a-a5b1-a8f3bdecaaed,687abbe1-f9b4-49df-9147-d5d8cbd1c067,5d39d79c-4239-4d6f-945c-67aa0907b280,41139d43-6792-414e-97a3-534993641777</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>bf8319724f80a98bb61c9dd50b31b3eb</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;Because he &lt;u&gt;had forgotten&lt;/u&gt; his keys, he had to wait in the rain.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="b7ba9ecc-b067-4a5a-a5b1-a8f3bdecaaed">
+              <material>
+                <mattext texttype="text/html">past progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="687abbe1-f9b4-49df-9147-d5d8cbd1c067">
+              <material>
+                <mattext texttype="text/html">past simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5d39d79c-4239-4d6f-945c-67aa0907b280">
+              <material>
+                <mattext texttype="text/html">past perfect simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41139d43-6792-414e-97a3-534993641777">
+              <material>
+                <mattext texttype="text/html">past perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">5d39d79c-4239-4d6f-945c-67aa0907b280</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="257e37048c657f7da5ce5b035c0fbf9a" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>5fa201a0-fd0b-44b7-861f-c44c54bbda45,f4e3b929-ce76-407d-9ecb-fb81289354aa,1ae354fb-3e8c-4e57-b955-c02b4ba1da5e,63b83759-bfd9-44af-aa69-d4b5ac1d5474</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>d37a0a27eaee825aaac2d62085e56da5</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;I usually &lt;u&gt;don't eat&lt;/u&gt; breakfast.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="5fa201a0-fd0b-44b7-861f-c44c54bbda45">
+              <material>
+                <mattext texttype="text/html">future simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f4e3b929-ce76-407d-9ecb-fb81289354aa">
+              <material>
+                <mattext texttype="text/html">present simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="1ae354fb-3e8c-4e57-b955-c02b4ba1da5e">
+              <material>
+                <mattext texttype="text/html">past simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63b83759-bfd9-44af-aa69-d4b5ac1d5474">
+              <material>
+                <mattext texttype="text/html">past perfect</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">f4e3b929-ce76-407d-9ecb-fb81289354aa</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="cc52317ac4f66a95389c99683bfb49d0" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>06a1f59b-4fd5-497f-90b0-092b80ce085d,12e12f04-1ee9-4c80-815f-c587f685c173,72ab5e5a-10cc-4e11-8d00-de2457d6f0ae,219d8f5a-ce6c-4b3f-917e-40ecf536f7ff</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>f07fb54f5e6fbd0ebb81b4c6ed70eeda</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;When you &lt;u&gt;went&lt;/u&gt; to China, did you go to Shanghai?&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="06a1f59b-4fd5-497f-90b0-092b80ce085d">
+              <material>
+                <mattext texttype="text/html">past perfect</mattext>
+              </material>
+            </response_label>
+            <response_label ident="12e12f04-1ee9-4c80-815f-c587f685c173">
+              <material>
+                <mattext texttype="text/html">past progressive (continuous)</mattext>
+              </material>
+            </response_label>
+            <response_label ident="72ab5e5a-10cc-4e11-8d00-de2457d6f0ae">
+              <material>
+                <mattext texttype="text/html">past perfect simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="219d8f5a-ce6c-4b3f-917e-40ecf536f7ff">
+              <material>
+                <mattext texttype="text/html">past simple</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">219d8f5a-ce6c-4b3f-917e-40ecf536f7ff</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="65ebf43d445f00aa2000e32416031f19" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>ceb47c38-8e66-4931-8ffa-e9e5e30c74d8,7e0cd2f7-3b10-4b8f-a210-80b395e33441,36ad5ca7-4425-4e9d-b639-e3237b9813bb,28a3549d-f5f8-4b5e-89c1-3a4217b780c2</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>fea201c933ebb7924029a1edfe9d454e</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the tense of the underlined verb phrase:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;My parents &lt;u&gt;will have gone to bed&lt;/u&gt; by the time we get home.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="ceb47c38-8e66-4931-8ffa-e9e5e30c74d8">
+              <material>
+                <mattext texttype="text/html">past perfect</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7e0cd2f7-3b10-4b8f-a210-80b395e33441">
+              <material>
+                <mattext texttype="text/html">future simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="36ad5ca7-4425-4e9d-b639-e3237b9813bb">
+              <material>
+                <mattext texttype="text/html">future perfect simple</mattext>
+              </material>
+            </response_label>
+            <response_label ident="28a3549d-f5f8-4b5e-89c1-3a4217b780c2">
+              <material>
+                <mattext texttype="text/html">future perfect progressive (continuous)</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">36ad5ca7-4425-4e9d-b639-e3237b9813bb</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+    </item>
+    <item ident="c6033afe216a86804d3de40151d4f778" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>matching_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>05a7bf96-2243-4c4b-9ef8-36089c47eb62,3e1cca84-d94c-4ea7-ab7c-1b300a510603,41d280d5-536f-4650-9d95-4f056abe24da,5fd50735-b2e2-4663-8e32-eb06a755b21c,8cea508e-b658-4fd0-92ba-06a9ab770d1b,a193a6cb-fc08-4cb1-92c6-69eb82102871,a2326431-54da-48eb-b22f-59689e1c81bc</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>af80f4dbd848d9065cb06a0058fb2655</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>scoring_algorithm</fieldlabel>
+            <fieldentry>PartialDeep</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Match the parts of this sentence with their labels:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;After class I'll give you the address of the restaurant I was talking about.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response_a2326431-54da-48eb-b22f-59689e1c81bc">
+          <material>
+            <mattext texttype="text/plain">After class</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_41d280d5-536f-4650-9d95-4f056abe24da">
+          <material>
+            <mattext texttype="text/plain">I</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+          <material>
+            <mattext texttype="text/plain">'ll give</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+          <material>
+            <mattext texttype="text/plain">you</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_5fd50735-b2e2-4663-8e32-eb06a755b21c">
+          <material>
+            <mattext texttype="text/plain">the address</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+          <material>
+            <mattext texttype="text/plain">of the restaurant</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_a193a6cb-fc08-4cb1-92c6-69eb82102871">
+          <material>
+            <mattext texttype="text/plain">I was talking about</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="05a7bf96-2243-4c4b-9ef8-36089c47eb62">
+              <material>
+                <mattext>indirect object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3e1cca84-d94c-4ea7-ab7c-1b300a510603">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="41d280d5-536f-4650-9d95-4f056abe24da">
+              <material>
+                <mattext>subject</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5fd50735-b2e2-4663-8e32-eb06a755b21c">
+              <material>
+                <mattext>direct object</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8cea508e-b658-4fd0-92ba-06a9ab770d1b">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a193a6cb-fc08-4cb1-92c6-69eb82102871">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a2326431-54da-48eb-b22f-59689e1c81bc">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_a2326431-54da-48eb-b22f-59689e1c81bc">a2326431-54da-48eb-b22f-59689e1c81bc</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_41d280d5-536f-4650-9d95-4f056abe24da">41d280d5-536f-4650-9d95-4f056abe24da</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_3e1cca84-d94c-4ea7-ab7c-1b300a510603">3e1cca84-d94c-4ea7-ab7c-1b300a510603</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_05a7bf96-2243-4c4b-9ef8-36089c47eb62">05a7bf96-2243-4c4b-9ef8-36089c47eb62</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_5fd50735-b2e2-4663-8e32-eb06a755b21c">5fd50735-b2e2-4663-8e32-eb06a755b21c</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_8cea508e-b658-4fd0-92ba-06a9ab770d1b">8cea508e-b658-4fd0-92ba-06a9ab770d1b</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_a193a6cb-fc08-4cb1-92c6-69eb82102871">a193a6cb-fc08-4cb1-92c6-69eb82102871</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Uh-oh! Try again!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="aa8e80504408427e0efd661fdacfa0bd" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>multiple_choice_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>1ab410c0-2797-41db-8c32-5b77726b4b7b,574508c5-c0ca-424f-ab11-aa1943249856,77acd554-72ff-40d4-b721-ffefeb7def63,7fad3b3d-1585-4e71-b033-8bef8e9a1ab6</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>0a9c5503d7fa6e5b7f254c8daa43d262</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined part of the sentence below:&lt;/div&gt;
+&lt;div&gt;&lt;em&gt;Your son has gotten &lt;u&gt;much bigger&lt;/u&gt; since I last saw him.&lt;/em&gt;&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="1ab410c0-2797-41db-8c32-5b77726b4b7b">
+              <material>
+                <mattext texttype="text/html">adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="574508c5-c0ca-424f-ab11-aa1943249856">
+              <material>
+                <mattext texttype="text/html">adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="77acd554-72ff-40d4-b721-ffefeb7def63">
+              <material>
+                <mattext texttype="text/html">adverb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fad3b3d-1585-4e71-b033-8bef8e9a1ab6">
+              <material>
+                <mattext texttype="text/html">noun phrase</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">1ab410c0-2797-41db-8c32-5b77726b4b7b</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Swell!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">This is an adjective acting as a complement (e.g. "I'm getting &lt;u&gt;tired&lt;/u&gt;.") The adverb "much" just intensifies the adjective.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="e3560237fd1135132ccd8537df2aa68f" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>matching_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>4368e57e-effe-436a-bb9d-7803b77b4ca8,63d0487f-542a-48cf-bd3a-61e468754c3d,686f889c-4af7-415d-bb1b-f1d34fbf0a61,9d68da24-7f9a-4808-816d-b81fc1f8e1ed,ef3ade47-4344-4523-9932-30368ed503df,faa596db-2190-4ebf-b00e-b8ea05a4e515</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>efd3228a546ba654b281e28b8f6385fe</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>scoring_algorithm</fieldlabel>
+            <fieldentry>PartialDeep</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the kind of words in *asterisks* in the sentences below.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response_9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+          <material>
+            <mattext texttype="text/plain">The *women* decided to leave the next morning.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_63d0487f-542a-48cf-bd3a-61e468754c3d">
+          <material>
+            <mattext texttype="text/plain">*Milk* contains a lot of calcium.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_4368e57e-effe-436a-bb9d-7803b77b4ca8">
+          <material>
+            <mattext texttype="text/plain">I gave him a shirt *and* a tie for his birthday.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+          <material>
+            <mattext texttype="text/plain">I have always wanted to go to France, *although* I doubt I ever will.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_faa596db-2190-4ebf-b00e-b8ea05a4e515">
+          <material>
+            <mattext texttype="text/plain">Can I *make* you a sandwich?</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_ef3ade47-4344-4523-9932-30368ed503df">
+          <material>
+            <mattext texttype="text/plain">Please *wait* here.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="4368e57e-effe-436a-bb9d-7803b77b4ca8">
+              <material>
+                <mattext>coordinating conjunction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="63d0487f-542a-48cf-bd3a-61e468754c3d">
+              <material>
+                <mattext>non-count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="686f889c-4af7-415d-bb1b-f1d34fbf0a61">
+              <material>
+                <mattext>subordinating conjunction/preposition</mattext>
+              </material>
+            </response_label>
+            <response_label ident="9d68da24-7f9a-4808-816d-b81fc1f8e1ed">
+              <material>
+                <mattext>count noun</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ef3ade47-4344-4523-9932-30368ed503df">
+              <material>
+                <mattext>intransitive verb</mattext>
+              </material>
+            </response_label>
+            <response_label ident="faa596db-2190-4ebf-b00e-b8ea05a4e515">
+              <material>
+                <mattext>transitive verb</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_9d68da24-7f9a-4808-816d-b81fc1f8e1ed">9d68da24-7f9a-4808-816d-b81fc1f8e1ed</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_63d0487f-542a-48cf-bd3a-61e468754c3d">63d0487f-542a-48cf-bd3a-61e468754c3d</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_4368e57e-effe-436a-bb9d-7803b77b4ca8">4368e57e-effe-436a-bb9d-7803b77b4ca8</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_686f889c-4af7-415d-bb1b-f1d34fbf0a61">686f889c-4af7-415d-bb1b-f1d34fbf0a61</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_faa596db-2190-4ebf-b00e-b8ea05a4e515">faa596db-2190-4ebf-b00e-b8ea05a4e515</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_ef3ade47-4344-4523-9932-30368ed503df">ef3ade47-4344-4523-9932-30368ed503df</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">16.67</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Better try again!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="f9b21e4c764d9847da2f46032cefdedc" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>matching_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>2afd6fd9-6c88-4526-8b81-b59026fadd7e,3d68f67e-71fc-4edd-821e-5fe4ef75f254,4094f4d7-3a02-43d0-9381-c2e4355888d3,5b431dda-024d-4d20-a7cb-e7267010b39d,a685ecbd-7b5d-4602-9e7d-8a41de99f3ca,b8f33706-f34e-4fe9-bf5e-23cedb270e29,e29f8fc8-4069-4d0b-bd45-6269900c8edd</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>09f57369eb92d9c521622efb8e358b2b</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>scoring_algorithm</fieldlabel>
+            <fieldentry>PartialDeep</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Match the modal verb phrases with their meanings.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response_2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+          <material>
+            <mattext texttype="text/plain">You should get some rest - you look exhausted.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+          <material>
+            <mattext texttype="text/plain">You must not tell anyone about this!</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+          <material>
+            <mattext texttype="text/plain">Could my daughter use your bathroom, please?</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+          <material>
+            <mattext texttype="text/plain">There must be a problem with the hard drive.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_5b431dda-024d-4d20-a7cb-e7267010b39d">
+          <material>
+            <mattext texttype="text/plain">When I was young I would often pretend to be invisible.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+          <material>
+            <mattext texttype="text/plain">When I was young I could say the alphabet backwards in 5 seconds.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_4094f4d7-3a02-43d0-9381-c2e4355888d3">
+          <material>
+            <mattext texttype="text/plain">That could be Eric at the door.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="2afd6fd9-6c88-4526-8b81-b59026fadd7e">
+              <material>
+                <mattext>advice</mattext>
+              </material>
+            </response_label>
+            <response_label ident="3d68f67e-71fc-4edd-821e-5fe4ef75f254">
+              <material>
+                <mattext>ability</mattext>
+              </material>
+            </response_label>
+            <response_label ident="4094f4d7-3a02-43d0-9381-c2e4355888d3">
+              <material>
+                <mattext>possibility</mattext>
+              </material>
+            </response_label>
+            <response_label ident="5b431dda-024d-4d20-a7cb-e7267010b39d">
+              <material>
+                <mattext>past habit</mattext>
+              </material>
+            </response_label>
+            <response_label ident="a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">
+              <material>
+                <mattext>deduction</mattext>
+              </material>
+            </response_label>
+            <response_label ident="b8f33706-f34e-4fe9-bf5e-23cedb270e29">
+              <material>
+                <mattext>permission</mattext>
+              </material>
+            </response_label>
+            <response_label ident="e29f8fc8-4069-4d0b-bd45-6269900c8edd">
+              <material>
+                <mattext>obligation</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_2afd6fd9-6c88-4526-8b81-b59026fadd7e">2afd6fd9-6c88-4526-8b81-b59026fadd7e</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_e29f8fc8-4069-4d0b-bd45-6269900c8edd">e29f8fc8-4069-4d0b-bd45-6269900c8edd</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_b8f33706-f34e-4fe9-bf5e-23cedb270e29">b8f33706-f34e-4fe9-bf5e-23cedb270e29</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_a685ecbd-7b5d-4602-9e7d-8a41de99f3ca">a685ecbd-7b5d-4602-9e7d-8a41de99f3ca</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_5b431dda-024d-4d20-a7cb-e7267010b39d">5b431dda-024d-4d20-a7cb-e7267010b39d</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_3d68f67e-71fc-4edd-821e-5fe4ef75f254">3d68f67e-71fc-4edd-821e-5fe4ef75f254</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_4094f4d7-3a02-43d0-9381-c2e4355888d3">4094f4d7-3a02-43d0-9381-c2e4355888d3</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">14.29</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Oops! Try again</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="d2ec08f59f2ea0bd95b65d51a61f1a7c" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>matching_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>7257929a-c499-49cc-a064-24cf4b2e7b01,7fd50b2d-71f6-4646-91fa-50c754bfaa41,8e534c14-0e4c-4d3d-ae78-ee20e473b139,bd65b9d0-a39d-46e6-80a1-f304ee1cc35e,d8f38fb9-5984-4991-9dd9-5d4ace8c6389,dd7dc548-b19c-4d15-95d1-ff795a18eab3,f3f3c824-e955-4181-bd39-023cb2132a9b,ff0ffe08-cf2e-46e5-aad2-82448468602a</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>52c8e410155b6e29520f19d81b86052c</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>scoring_algorithm</fieldlabel>
+            <fieldentry>PartialDeep</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Identify the underlined parts of each sentence by matching them with their description.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response_d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+          <material>
+            <mattext texttype="text/plain">The rain in Spain &lt;u&gt;stays&lt;/u&gt; mainly in the plain.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_7257929a-c499-49cc-a064-24cf4b2e7b01">
+          <material>
+            <mattext texttype="text/plain">How much is that doggie &lt;u&gt;in the window&lt;/u&gt;?</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+          <material>
+            <mattext texttype="text/plain">She left work &lt;u&gt;at four o'clock today&lt;/u&gt;.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_ff0ffe08-cf2e-46e5-aad2-82448468602a">
+          <material>
+            <mattext texttype="text/plain">Will you still need me &lt;u&gt;when I'm 64&lt;/u&gt;?</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+          <material>
+            <mattext texttype="text/plain">The man who sold me these beans told me &lt;u&gt;they were magic&lt;/u&gt;.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+          <material>
+            <mattext texttype="text/plain">I think that there is &lt;u&gt;a problem&lt;/u&gt;.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+          <material>
+            <mattext texttype="text/plain">The car &lt;u&gt;which is parked across the street&lt;/u&gt; is mine.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+        <response_lid ident="response_f3f3c824-e955-4181-bd39-023cb2132a9b">
+          <material>
+            <mattext texttype="text/plain">They have a &lt;u&gt;brand new&lt;/u&gt; Toyota Prius.</mattext>
+          </material>
+          <render_choice>
+            <response_label ident="7257929a-c499-49cc-a064-24cf4b2e7b01">
+              <material>
+                <mattext>adjectival prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="7fd50b2d-71f6-4646-91fa-50c754bfaa41">
+              <material>
+                <mattext>adverbial prepositional phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="8e534c14-0e4c-4d3d-ae78-ee20e473b139">
+              <material>
+                <mattext>adjective clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">
+              <material>
+                <mattext>noun phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="d8f38fb9-5984-4991-9dd9-5d4ace8c6389">
+              <material>
+                <mattext>verb phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="dd7dc548-b19c-4d15-95d1-ff795a18eab3">
+              <material>
+                <mattext>noun clause</mattext>
+              </material>
+            </response_label>
+            <response_label ident="f3f3c824-e955-4181-bd39-023cb2132a9b">
+              <material>
+                <mattext>adjective phrase</mattext>
+              </material>
+            </response_label>
+            <response_label ident="ff0ffe08-cf2e-46e5-aad2-82448468602a">
+              <material>
+                <mattext>adverb clause</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_d8f38fb9-5984-4991-9dd9-5d4ace8c6389">d8f38fb9-5984-4991-9dd9-5d4ace8c6389</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_7257929a-c499-49cc-a064-24cf4b2e7b01">7257929a-c499-49cc-a064-24cf4b2e7b01</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_7fd50b2d-71f6-4646-91fa-50c754bfaa41">7fd50b2d-71f6-4646-91fa-50c754bfaa41</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_ff0ffe08-cf2e-46e5-aad2-82448468602a">ff0ffe08-cf2e-46e5-aad2-82448468602a</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_dd7dc548-b19c-4d15-95d1-ff795a18eab3">dd7dc548-b19c-4d15-95d1-ff795a18eab3</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_bd65b9d0-a39d-46e6-80a1-f304ee1cc35e">bd65b9d0-a39d-46e6-80a1-f304ee1cc35e</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_8e534c14-0e4c-4d3d-ae78-ee20e473b139">8e534c14-0e4c-4d3d-ae78-ee20e473b139</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+        <respcondition>
+          <conditionvar>
+            <varequal respident="response_f3f3c824-e955-4181-bd39-023cb2132a9b">f3f3c824-e955-4181-bd39-023cb2132a9b</varequal>
+          </conditionvar>
+          <setvar action="Add" varname="SCORE">12.50</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Better try again.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="fa438ca18476d74a1dea50babfb2199d" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>true_false_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>true_choice,false_choice</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>24318b801a2efaa02596204508b6eb4f</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Most abstract nouns are non-count.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="true_choice">
+              <material>
+                <mattext texttype="text/html">True</mattext>
+              </material>
+            </response_label>
+            <response_label ident="false_choice">
+              <material>
+                <mattext texttype="text/html">False</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">true_choice</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">:(</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="26d83da29c40fefd79a70bfc144d58ad" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>true_false_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>true_choice,false_choice</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>5229d406f0d01676a91beda2c75b2a6c</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Aspect refers to whether something is past, present, or future.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="true_choice">
+              <material>
+                <mattext texttype="text/html">True</mattext>
+              </material>
+            </response_label>
+            <response_label ident="false_choice">
+              <material>
+                <mattext texttype="text/html">False</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">false_choice</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Good job!</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">No, it refers to the duration of the verb or its connection to the time frame.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="c3cff2056b94ce88adcd6430597c10cb" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>true_false_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>true_choice,false_choice</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>6e7198fe16af82f348fe2c97e8dda9ad</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;Not all languages have articles ("a/n" or "the").&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="true_choice">
+              <material>
+                <mattext texttype="text/html">True</mattext>
+              </material>
+            </response_label>
+            <response_label ident="false_choice">
+              <material>
+                <mattext texttype="text/html">False</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">true_choice</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Chinese, Korean, and Japanese have no articles.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+    <item ident="e5b79e813e811edb1b64ecf6e554af9d" title="Question">
+      <itemmetadata>
+        <qtimetadata>
+          <qtimetadatafield>
+            <fieldlabel>question_type</fieldlabel>
+            <fieldentry>true_false_question</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>points_possible</fieldlabel>
+            <fieldentry/>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>original_answer_ids</fieldlabel>
+            <fieldentry>true_choice,false_choice</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>assessment_question_identifierref</fieldlabel>
+            <fieldentry>4162cc9337b464dc3227c1b3717873ec</fieldentry>
+          </qtimetadatafield>
+          <qtimetadatafield>
+            <fieldlabel>calculator_type</fieldlabel>
+            <fieldentry>none</fieldentry>
+          </qtimetadatafield>
+        </qtimetadata>
+      </itemmetadata>
+      <presentation>
+        <material>
+          <mattext texttype="text/html">&lt;div&gt;All languages have parts of speech, like nouns and verbs.&lt;/div&gt;</mattext>
+        </material>
+        <response_lid ident="response1" rcardinality="Single">
+          <render_choice>
+            <response_label ident="true_choice">
+              <material>
+                <mattext texttype="text/html">True</mattext>
+              </material>
+            </response_label>
+            <response_label ident="false_choice">
+              <material>
+                <mattext texttype="text/html">False</mattext>
+              </material>
+            </response_label>
+          </render_choice>
+        </response_lid>
+      </presentation>
+      <resprocessing>
+        <outcomes>
+          <decvar maxvalue="100" minvalue="0" varname="SCORE" vartype="Decimal"/>
+        </outcomes>
+        <respcondition continue="No">
+          <conditionvar>
+            <varequal respident="response1">true_choice</varequal>
+          </conditionvar>
+          <setvar action="Set" varname="SCORE">100</setvar>
+        </respcondition>
+      </resprocessing>
+      <itemfeedback ident="correct_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">That's right.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+      <itemfeedback ident="general_incorrect_fb">
+        <flow_mat>
+          <material>
+            <mattext texttype="text/html">Yes - they might look and behave differently, but those categories are present in every language.</mattext>
+          </material>
+        </flow_mat>
+      </itemfeedback>
+    </item>
+  </objectbank>
+</questestinterop>
